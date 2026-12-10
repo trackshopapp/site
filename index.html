@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TrackShop — mağazanı telefondan idarə et</title>
+<meta name="description" content="Kiçik mağazalar üçün qalıq və satış idarəetməsi: barkodla satış, az qalan məhsul bildirişi, gün sonu hesabatı və satıcı hesabları.">
+<meta name="claude:search" content="Azerbaijani product landing page for TrackShop, an iOS app that lets a small shop owner run stock and sales from a phone: barcode selling, low-stock alerts, cash and card split payments, an end-of-day cash report and separate sales associate accounts. Teal gradient hero with phone screenshots, feature sections, a short FAQ and a contact call to action.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+  /* Layout: full-bleed teal hero, then light sections on a cool neutral. Manrope throughout. */
+  :root{
+    --ink:#0E2228; --body:#3E5760; --muted:#6B828A;
+    --paper:#F4F7F6; --card:#FFFFFF; --line:#DEE8E6;
+    --deep:#0B3D5C; --teal:#0E6E75; --green:#14A37F;
+    --font:'Manrope',system-ui,-apple-system,sans-serif;
+  }
+  @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+    --ink:#EAF2F0; --body:#B3C6CB; --muted:#8CA3A9;
+    --paper:#0A1417; --card:#12232770; --line:#20383D; color-scheme:dark;}}
+  :root[data-theme="dark"]{
+    --ink:#EAF2F0; --body:#B3C6CB; --muted:#8CA3A9;
+    --paper:#0A1417; --card:#12232770; --line:#20383D; color-scheme:dark;}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font:500 17px/1.6 var(--font);-webkit-font-smoothing:antialiased}
+  h1,h2,h3{margin:0;font-weight:800;letter-spacing:-.02em;text-wrap:balance;line-height:1.1}
+  p{margin:0}
+  img{max-width:100%;display:block}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+  .hero{background:linear-gradient(145deg,var(--deep) 0%,var(--teal) 48%,var(--green) 100%);
+    color:#fff;padding:34px 0 0;overflow:hidden;position:relative}
+  .hero::after{content:"";position:absolute;right:-180px;top:-200px;width:620px;height:620px;
+    border-radius:50%;background:rgba(255,255,255,.07)}
+  .brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:20px;position:relative;z-index:1}
+  .mark{width:38px;height:38px;border-radius:11px;background:rgba(255,255,255,.17);
+    display:grid;place-items:center}
+  .mark svg{width:21px;height:21px}
+  .hero .grid{display:grid;grid-template-columns:1fr 310px;gap:40px;align-items:end;
+    padding-top:54px;position:relative;z-index:1}
+  .hero h1{font-size:clamp(34px,5.4vw,54px)}
+  .hero .lead{margin-top:18px;font-size:clamp(17px,2.2vw,20px);color:rgba(255,255,255,.88);max-width:30ch}
+  .pills{display:flex;flex-wrap:wrap;gap:9px;margin:28px 0 46px}
+  .pills span{border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:700}
+  .shot{border-radius:26px;box-shadow:0 26px 60px rgba(0,25,30,.42);display:block;margin-bottom:-6px}
+  @media (max-width:760px){
+    .hero .grid{grid-template-columns:1fr;gap:12px;padding-top:36px}
+    .hero .shot{max-width:268px;margin:6px auto -6px}
+    .pills{margin-bottom:26px}
+  }
+</style>
+<header class="hero">
+  <div class="wrap">
+    <div class="brand">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="#fff"><rect x="2" y="14" width="5" height="8" rx="1.6" opacity=".45"/><rect x="9" y="9" width="5" height="13" rx="1.6" opacity=".75"/><path d="M19 22h-3a1.6 1.6 0 0 1-1.6-1.6V8H12l5-6 5 6h-2.4v12.4A1.6 1.6 0 0 1 19 22z"/></svg>
+      </span>
+      TrackShop
+    </div>
+    <div class="grid">
+      <div>
+        <h1>Mağazanı telefondan idarə et</h1>
+        <p class="lead">Qalıq, satış və komanda bir tətbiqdə. Barkodu oxut, satış bitsin —
+          qalıq özü azalsın.</p>
+        <div class="pills">
+          <span>Barkodla satış</span>
+          <span>Az qalan məhsul bildirişi</span>
+          <span>Gün sonu hesabatı</span>
+          <span>Satıcı hesabları</span>
+        </div>
+      </div>
+      <img class="shot" src="img/home.jpg" alt="TrackShop ana səhifəsi: bugünkü satış, son 7 gün və az qalan məhsullar" width="560" height="1217">
+    </div>
+  </div>
+</header>
+
+<style>
+  .pain{padding:64px 0 10px}
+  .pain h2{font-size:clamp(25px,4vw,34px);max-width:20ch}
+  .pain .list{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:30px}
+  .pain .item{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 20px 22px}
+  .pain .item b{display:block;font-size:16px;margin-bottom:5px}
+  .pain .item p{color:var(--body);font-size:15.5px}
+</style>
+<section class="pain">
+  <div class="wrap">
+    <h2>Tanış gəlirsə, bu tətbiq sizin üçündür</h2>
+    <div class="list">
+      <div class="item"><b>«O məhsul var?»</b>
+        <p>Cavab vermək üçün rəfə baxmaq lazım gəlir, çünki dəqiq qalığı heç kim bilmir.</p></div>
+      <div class="item"><b>Axşam kassa tutuşmur</b>
+        <p>Nağd nə qədər, kart nə qədər — hamısı yaddaşdan və kağızdan hesablanır.</p></div>
+      <div class="item"><b>Mal gözlənilmədən bitir</b>
+        <p>Ən çox satılan məhsul qurtarır, sifariş isə bir həftə gec verilir.</p></div>
+      <div class="item"><b>Satıcı nə satıb?</b>
+        <p>Mağazada olmayanda günün necə keçdiyini soruşmaqdan başqa yol qalmır.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .feat{padding:56px 0}
+  .row{display:grid;grid-template-columns:1fr 300px;gap:46px;align-items:center;
+    padding:30px 0;border-top:1px solid var(--line)}
+  .row:nth-child(even){grid-template-columns:300px 1fr}
+  .row:nth-child(even) .copy{order:2}
+  .row h3{font-size:clamp(22px,3.2vw,28px)}
+  .row p{margin-top:12px;color:var(--body);max-width:46ch}
+  .row ul{margin:14px 0 0;padding-left:19px;color:var(--body)}
+  .row li{margin:5px 0}
+  .row img{border-radius:20px;border:1px solid var(--line);
+    box-shadow:0 16px 40px rgba(10,40,45,.13)}
+  @media (max-width:760px){
+    .row,.row:nth-child(even){grid-template-columns:1fr;gap:22px}
+    .row:nth-child(even) .copy{order:0}
+    .row img{max-width:260px;margin:0 auto}
+  }
+</style>
+<section class="feat">
+  <div class="wrap">
+
+    <div class="row">
+      <div class="copy">
+        <h3>Satış üç toxunuşla</h3>
+        <p>Barkodu oxudun, məhsul səbətə düşsün, ödənişi seçin. Barkodu olmayan
+          məhsulu adı ilə tapmaq olar.</p>
+        <ul>
+          <li>Səbətdə sayı artır-azalır, endirim əlavə olunur</li>
+          <li>Satış tamamlananda qalıq özü azalır</li>
+        </ul>
+      </div>
+      <img src="img/cart.jpg" alt="Səbət ekranı: iki məhsul, endirim və ümumi məbləğ" width="560" height="1217" loading="lazy">
+    </div>
+
+    <div class="row">
+      <div class="copy">
+        <h3>Nağd, kart, köçürmə — və ya qarışıq</h3>
+        <p>Müştəri yarısını nağd, yarısını kartla ödəyirsə, məbləği bölün. Nağd
+          ödənişdə qalığı tətbiq özü hesablayır.</p>
+      </div>
+      <img src="img/payment.jpg" alt="Ödəniş ekranı: nağd, kart, köçürmə və qarışıq seçimləri" width="560" height="1217" loading="lazy">
+    </div>
+
+    <div class="row">
+      <div class="copy">
+        <h3>Gün sonu hesabatı bir düymə ilə</h3>
+        <p>Dövriyyə, satış sayı, orta çek. Ödəniş növünə görə bölgü və hər satıcının
+          nəticəsi. Qaytarmalar avtomatik çıxılır.</p>
+        <ul>
+          <li>Kassadakı pulla üst-üstə düşən rəqəm</li>
+          <li>Hesabatı paylaşmaq olar</li>
+        </ul>
+      </div>
+      <img src="img/endofday.jpg" alt="Gün sonu çıxarışı: dövriyyə, ödəniş növləri və satıcılar üzrə bölgü" width="560" height="1217" loading="lazy">
+    </div>
+
+    <div class="row">
+      <div class="copy">
+        <h3>Hər məhsuldan nə qazandığınız aydındır</h3>
+        <p>Satış qiyməti, maya dəyəri və qazanc faizi yan-yana. Qalıq, barkod,
+          kateqoriya və bu ay neçə ədəd satıldığı da burada.</p>
+        <ul>
+          <li>Az qalan məhsul üçün həddi özünüz təyin edirsiniz</li>
+          <li>Hədd keçiləndə ana səhifədə xəbərdarlıq çıxır</li>
+        </ul>
+      </div>
+      <img src="img/product.jpg" alt="Məhsul səhifəsi: qiymət, maya dəyəri, qazanc faizi və qalıq" width="560" height="1217" loading="lazy">
+    </div>
+
+    <div class="row">
+      <div class="copy">
+        <h3>Satıcıların öz hesabı var</h3>
+        <p>Hər satıcı öz e-poçtu ilə daxil olur və yalnız öz satışlarını görür.
+          Hesabatlar və komanda idarəsi yalnız sahibkarda qalır.</p>
+      </div>
+      <img src="img/sales.jpg" alt="Satışlar siyahısı: tarix, satıcı, məbləğ və ödəniş növü" width="560" height="1217" loading="lazy">
+    </div>
+
+  </div>
+</section>
+
+<style>
+  .faq{padding:10px 0 60px}
+  .faq h2{font-size:clamp(23px,3.6vw,30px);margin-bottom:22px}
+  .faq .q{border-top:1px solid var(--line);padding:18px 0}
+  .faq .q b{display:block;font-size:17px;margin-bottom:5px}
+  .faq .q p{color:var(--body);font-size:15.5px;max-width:60ch}
+</style>
+<section class="faq">
+  <div class="wrap">
+    <h2>Tez-tez verilən suallar</h2>
+    <div class="q"><b>Barkod oxuyucu cihaz almalıyam?</b>
+      <p>Xeyr. Telefonun kamerası barkodu oxuyur. Barkodu olmayan məhsulu adı ilə
+        tapıb səbətə atmaq olar.</p></div>
+    <div class="q"><b>Bir neçə mağazam var, hamısını izləyə bilərəm?</b>
+      <p>Bəli. Hər məkanın öz qalığı olur, məhsulu məkanlar arasında köçürmək və bu
+        köçürmələrin tarixçəsinə baxmaq mümkündür.</p></div>
+    <div class="q"><b>Satıcı qiymətləri və hesabatları görür?</b>
+      <p>Xeyr. Satıcı məhsulları və öz satışlarını görür. Maya dəyəri, qazanc və
+        ümumi hesabatlar yalnız sahibkara açıqdır.</p></div>
+    <div class="q"><b>İnternetsiz işləyir?</b>
+      <p>Xeyr. Məlumat serverdə saxlanılır ki, eyni mağazada bir neçə nəfər eyni
+        anda işləyə bilsin. Bağlantı kəsiləndə tətbiq xəbərdarlıq göstərir.</p></div>
+    <div class="q"><b>Məlumatlarım kimə görünür?</b>
+      <p>Yalnız sizə və öz komandanıza. Reklam, analitika və izləmə alətləri
+        yoxdur, məlumat üçüncü tərəflərə verilmir.</p></div>
+  </div>
+</section>
+
+<style>
+  .cta{background:linear-gradient(135deg,var(--teal),var(--green));color:#fff;padding:54px 0}
+  .cta h2{font-size:clamp(25px,4vw,34px)}
+  .cta p{margin-top:12px;color:rgba(255,255,255,.9);max-width:46ch}
+  .cta .act{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+  .cta a{background:#fff;color:#0B3D5C;text-decoration:none;font-weight:800;
+    padding:13px 22px;border-radius:999px;font-size:16px}
+  .cta a.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55)}
+  .soon{display:inline-block;margin-top:22px;font-size:14px;font-weight:700;
+    border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:6px 14px}
+  footer{padding:30px 0 56px;color:var(--muted);font-size:14.5px}
+  footer .links{display:flex;flex-wrap:wrap;gap:16px;margin-top:10px}
+  footer a{color:var(--muted)}
+</style>
+<section class="cta">
+  <div class="wrap">
+    <h2>Mağazanızda sınamaq istəyirsiniz?</h2>
+    <p>Yazın — tətbiqi göstərim, mağazanıza uyğun olub-olmadığını birlikdə baxaq.
+      Öhdəlik yoxdur.</p>
+    <div class="act">
+      <a href="mailto:trackshop.app@gmail.com">trackshop.app@gmail.com</a>
+      <a class="ghost" href="https://trackshopapp.github.io/trackshop-site/support.html">Dəstək</a>
+    </div>
+    <span class="soon">Tezliklə App Store-da</span>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    © 2026 TrackShop
+    <div class="links">
+      <a href="https://trackshopapp.github.io/trackshop-site/privacy.html">Məxfilik siyasəti</a>
+      <a href="https://trackshopapp.github.io/trackshop-site/support.html">Dəstək</a>
+      <a href="mailto:trackshop.app@gmail.com">trackshop.app@gmail.com</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
