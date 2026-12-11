@@ -26,7 +26,12 @@ p{margin:0}img{max-width:100%;display:block}a{color:inherit}
 .nav nav{display:flex;gap:2px;flex-wrap:wrap}
 .nav nav a{text-decoration:none;font-size:15px;font-weight:600;color:var(--mute);padding:10px 13px;border-radius:10px}
 .nav nav a.on{color:var(--ink);background:var(--soft)}
-@media(max-width:760px){.nav nav{display:none}.nav .btn{min-height:44px;padding:0 16px}}
+/* language picker */
+.lang-pick{display:flex;gap:2px;background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:3px;flex:none}
+.lang-pick button{border:0;background:transparent;font:700 12.5px/1 Inter,system-ui,sans-serif;color:var(--mute);padding:8px 9px;border-radius:9px;cursor:pointer;letter-spacing:.02em}
+.lang-pick button:hover{color:var(--ink)}
+.lang-pick button[aria-current="true"]{background:#fff;color:var(--teal);box-shadow:0 1px 3px rgba(15,27,45,.12)}
+@media(max-width:760px){.nav nav{display:none}.nav .btn{min-height:44px;padding:0 16px}.lang-pick button{padding:7px 7px;font-size:12px}}
 /* footer */
 footer{background:#0b1220;color:#8a97a8;font-size:14.5px}
 footer .wrap{padding:56px max(5vw,16px) 28px}
