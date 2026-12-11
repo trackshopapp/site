@@ -72,7 +72,7 @@
     "Hər ekranın açıq və qaranlıq versiyası var. Tətbiq telefonun rejiminə özü uyğunlaşır.": "Every screen comes in light and dark. The app follows your phone's setting on its own.",
     "PIN və Face ID": "PIN and Face ID",
     "Hər açılışda sürətli giriş": "Quick sign-in every time",
-    "Anında sinxron": "Instant sync",
+    "Buludda saxlanır": "Stored in the cloud",
     "Hər cihazda eyni məlumat": "The same data on every device",
     "Rol icazələri": "Role permissions",
     "Hər kəs öz işini görür": "Everyone sees just their own work",
@@ -168,7 +168,7 @@
     "Hər ekranın açıq və qaranlıq versiyası var. Tətbiq telefonun rejiminə özü uyğunlaşır.": "У каждого экрана есть светлая и тёмная версия. Приложение само подстраивается под настройку телефона.",
     "PIN və Face ID": "PIN и Face ID",
     "Hər açılışda sürətli giriş": "Быстрый вход при каждом запуске",
-    "Anında sinxron": "Мгновенная синхронизация",
+    "Buludda saxlanır": "Хранится в облаке",
     "Hər cihazda eyni məlumat": "Одни и те же данные на всех устройствах",
     "Rol icazələri": "Права по ролям",
     "Hər kəs öz işini görür": "Каждый видит только свою работу",
@@ -260,7 +260,7 @@
     "Hər ekranın açıq və qaranlıq versiyası var. Tətbiq telefonun rejiminə özü uyğunlaşır.": "Her ekranın açık ve koyu sürümü var. Uygulama telefonun moduna kendisi uyum sağlar.",
     "PIN və Face ID": "PIN ve Face ID",
     "Hər açılışda sürətli giriş": "Her açılışta hızlı giriş",
-    "Anında sinxron": "Anında senkron",
+    "Buludda saxlanır": "Bulutta saklanır",
     "Hər cihazda eyni məlumat": "Her cihazda aynı veri",
     "Rol icazələri": "Rol izinleri",
     "Hər kəs öz işini görür": "Herkes yalnızca kendi işini görür",
@@ -713,6 +713,63 @@
     "Qaytarma bağlıdır": "İade kapalıdır"
   };
   Object.keys(F).forEach(function (l) { for (var k in F[l]) T[l][k] = F[l][k]; });
+
+  var G = {};
+  G.en = {
+    "Dövriyyə, satış sayı, orta çek": "Turnover, sales count, average check",
+    "Məhsul detalı": "Product detail",
+    "Qiymət, qazanc, məkanlar": "Price, profit, locations",
+    "Tarixçə": "History",
+    "Satış, qaytarma, düzəliş": "Sale, return, adjustment",
+    "Stok azdır": "Low stock",
+    "Minimumdan aşağı məhsullar": "Products below their minimum",
+    "Sahib paneli": "Owner's dashboard",
+    "Sahib bütün mağazanı bir yerdən görür: gündəlik satış, hesabatlar, komanda və rol icazələri.": "The owner sees the whole shop from one place: the day's sales, reports, the team and role permissions.",
+    "Bugünkü satış və həftəlik qrafik": "Today's sales and the weekly chart",
+    "Həftə, ay, il üzrə dövriyyə": "Turnover by week, month and year",
+    "Komanda": "Team",
+    "Satıcılar və onların satışı": "Associates and what they sold",
+    "Sahib profili": "Owner's profile",
+    "Mağaza, komanda, təhlükəsizlik": "Shop, team, security",
+    "Satıcı profili": "Associate's profile"
+  };
+  G.ru = {
+    "Dövriyyə, satış sayı, orta çek": "Оборот, число продаж, средний чек",
+    "Məhsul detalı": "Карточка товара",
+    "Qiymət, qazanc, məkanlar": "Цена, прибыль, точки",
+    "Tarixçə": "История",
+    "Satış, qaytarma, düzəliş": "Продажа, возврат, корректировка",
+    "Stok azdır": "Мало на складе",
+    "Minimumdan aşağı məhsullar": "Товары ниже минимума",
+    "Sahib paneli": "Панель владельца",
+    "Sahib bütün mağazanı bir yerdən görür: gündəlik satış, hesabatlar, komanda və rol icazələri.": "Владелец видит весь магазин из одного места: продажи за день, отчёты, команду и права по ролям.",
+    "Bugünkü satış və həftəlik qrafik": "Продажи за сегодня и график недели",
+    "Həftə, ay, il üzrə dövriyyə": "Оборот за неделю, месяц и год",
+    "Komanda": "Команда",
+    "Satıcılar və onların satışı": "Продавцы и их продажи",
+    "Sahib profili": "Профиль владельца",
+    "Mağaza, komanda, təhlükəsizlik": "Магазин, команда, безопасность",
+    "Satıcı profili": "Профиль продавца"
+  };
+  G.tr = {
+    "Dövriyyə, satış sayı, orta çek": "Ciro, satış sayısı, ortalama sepet",
+    "Məhsul detalı": "Ürün detayı",
+    "Qiymət, qazanc, məkanlar": "Fiyat, kâr, konumlar",
+    "Tarixçə": "Geçmiş",
+    "Satış, qaytarma, düzəliş": "Satış, iade, düzeltme",
+    "Stok azdır": "Stok az",
+    "Minimumdan aşağı məhsullar": "Minimumun altındaki ürünler",
+    "Sahib paneli": "Sahip paneli",
+    "Sahib bütün mağazanı bir yerdən görür: gündəlik satış, hesabatlar, komanda və rol icazələri.": "Sahip tüm mağazayı tek yerden görür: günlük satış, raporlar, ekip ve rol izinleri.",
+    "Bugünkü satış və həftəlik qrafik": "Bugünkü satış ve haftalık grafik",
+    "Həftə, ay, il üzrə dövriyyə": "Hafta, ay ve yıl bazında ciro",
+    "Komanda": "Ekip",
+    "Satıcılar və onların satışı": "Personel ve satışları",
+    "Sahib profili": "Sahip profili",
+    "Mağaza, komanda, təhlükəsizlik": "Mağaza, ekip, güvenlik",
+    "Satıcı profili": "Personel profili"
+  };
+  Object.keys(G).forEach(function (l) { for (var k in G[l]) T[l][k] = G[l][k]; });
 
   /* ---------- engine ---------- */
 

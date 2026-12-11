@@ -80,9 +80,9 @@ p{margin:0}img{max-width:100%;display:block}a{color:inherit}
     <div class="facts"><div><b>4</b><span>dil: AZ, EN, RU, TR</span></div><div><b>2</b><span>istifadəçi rolu</span></div><div><b>Light · Dark</b><span>hər ekranın iki rejimi</span></div></div>
   </div>
   <div class="fan" aria-label="TrackShop tətbiqinin üç ekranı">
-    <img class="p1" src="assets/main-products.webp" alt="Məhsullar ekranı">
-    <img class="p2" src="assets/main-panel.webp" alt="Panel ekranı">
-    <img class="p3" src="assets/sale-receipt.webp" alt="Çek ekranı">
+    <img class="p1" src="assets/real-products.webp" alt="Məhsullar ekranı">
+    <img class="p2" src="assets/real-home.webp" alt="Panel ekranı">
+    <img class="p3" src="assets/real-saledetail.webp" alt="Çek ekranı">
     <div class="chip c1"><i style="background:#e3f5f2;color:#0e8a6a">▲</i><div><b>1 245.80 AZN</b><span>bugünkü satış</span></div></div>
     <div class="chip c2"><i style="background:#fdeaea;color:#e5484d">!</i><div><b>Qara çay · 2 əd.</b><span>az stok bildirişi</span></div></div>
   </div>
@@ -152,10 +152,10 @@ p{margin:0}img{max-width:100%;display:block}a{color:inherit}
   <div class="rgrid">
     <div class="rcard"><div><span class="rtag" style="background:var(--teal)">Mağaza sahibi · Owner</span><h3>Hər şeyə tam nəzarət</h3><ul>
       <li>Məhsul, qiymət və qalığı idarə edir</li><li>Satıcı hesablarını yaradır, PIN-i sıfırlayır</li><li>Qazanc və hesabatları görür</li><li>Qaytarma və köçürmə edir</li></ul></div>
-      <img src="assets/main-profile-owner.webp" alt="Owner profil ekranı"></div>
+      <img src="assets/real-profile.webp" alt="Owner profil ekranı"></div>
     <div class="rcard"><div><span class="rtag" style="background:var(--coral)">Satıcı · Sales Associate</span><h3>Yalnız öz işi</h3><ul>
       <li>Barkodla skan edib satır</li><li>Öz satışlarını və hesabatını görür</li><li class="no">Qiymət və qalığı dəyişə bilmir</li><li class="no">Qazanc və digər satıcılar görünmür</li></ul></div>
-      <img src="assets/main-profile-sales.webp" alt="Satıcı profil ekranı"></div>
+      <img src="assets/real-seller.webp" alt="Satıcı profil ekranı"></div>
   </div>
 </div></section>
 
@@ -176,8 +176,7 @@ p{margin:0}img{max-width:100%;display:block}a{color:inherit}
 .flowdesc{margin-top:18px;color:var(--mute);max-width:70ch}
 </style>
 <section class="band" id="screens"><div class="wrap">
-  <div class="gtop"><div><h2>Əsas axınlar</h2><p class="lead">Hər axın sahibin və satıcının gündəlik işindən götürülüb. Ekranlar sola sürüşdürülür.</p></div>
-    <div class="mode" role="group" aria-label="Rejim"><button id="m-light" aria-pressed="true">Light</button><button id="m-dark" aria-pressed="false">Dark</button></div></div>
+  <div class="gtop"><div><h2>Əsas axınlar</h2><p class="lead">Hər axın sahibin və satıcının gündəlik işindən götürülüb. Ekranlar sola sürüşdürülür.</p></div></div>
   <div class="tabs" role="tablist" id="tabs"></div>
   <p class="flowdesc" id="fdesc"></p>
   <div class="rail" id="rail" tabindex="0" aria-label="Ekranlar"></div>
@@ -303,26 +302,21 @@ p{margin:0}img{max-width:100%;display:block}a{color:inherit}
 {
 const flows=[
  {id:'sales',name:'Satış',desc:'Yeni satış səbətlə başlayır, ödənişlə davam edir və paylaşıla bilən çeklə bitir. Sahib qaytarma da edə bilər.',
-  s:[['ord-list','Sifarişlər','Günün satışları və xülasə'],['ord-cart','Səbət','Skan və ya axtarışla məhsul'],['ord-pay','Ödəniş','Nağd, kart, qarışıq'],['ord-done','Satış tamamlandı','Qısa çek və yeni satış'],['sale-detail','Satış detalı','Satıcı, məkan, ödəniş'],['sale-receipt','Çek','PDF, SMS və çap'],['ord-return','Qaytarma','Məhsul, say və səbəb']]},
+  s:[['real-cart','Səbət','Skan və ya axtarışla məhsul'],['real-pay','Ödəniş','Nağd, kart, qarışıq'],['real-saledetail','Satış detalı','Satıcı, məkan, ödəniş'],['real-sales','Satışlar','Dövriyyə, satış sayı, orta çek']]},
  {id:'products',name:'Məhsullar',desc:'Barkodu skan edib məhsulu tapmaq, qalığı izləmək və azalan məhsulları görmək.',
-  s:[['main-products','Məhsullar','Axtarış, filtr və qalıq'],['main-scan','Skan','Kamera ilə barkod'],['main-panel','Panel','Az qalan məhsullar']]},
- {id:'reports',name:'Hesabat',desc:'Həftə, ay və il üzrə dövriyyə, qazanc, kateqoriyalar və satıcıların nəticələri.',
-  s:[['rep-week','Həftə','Gündəlik dövriyyə'],['rep-month','Ay','Keçən ayla müqayisə'],['rep-year','İl','2026 və 2025'],['rep-month-more','Bölgü','Kateqoriya, məkan, satıcı'],['rep-share','Paylaş','PDF, Excel, CSV']]},
- {id:'roles',name:'Satıcı görünüşü',desc:'Satıcı eyni tətbiqi daha sadə görür: öz satışları, öz hesabatı, qiymət və qazanc olmadan.',
-  s:[['main-profile-sales','Profil','Mağaza bölmələri yoxdur'],['ord-seller','Mənim satışlarım','Bu gün, dünən, həftə'],['rep-seller','Mənim hesabatım','Qazanc görünmür'],['sale-seller','Satış detalı','Qaytarma bağlıdır']]}
+  s:[['real-products','Məhsullar','Axtarış, filtr və qalıq'],['real-product','Məhsul detalı','Qiymət, qazanc, məkanlar'],['real-history','Tarixçə','Satış, qaytarma, düzəliş'],['real-lowstock','Stok azdır','Minimumdan aşağı məhsullar']]},
+ {id:'owner',name:'Sahib paneli',desc:'Sahib bütün mağazanı bir yerdən görür: gündəlik satış, hesabatlar, komanda və rol icazələri.',
+  s:[['real-home','Panel','Bugünkü satış və həftəlik qrafik'],['real-report','Hesabat','Həftə, ay, il üzrə dövriyyə'],['real-team','Komanda','Satıcılar və onların satışı'],['real-profile','Sahib profili','Mağaza, komanda, təhlükəsizlik'],['real-seller','Satıcı profili','Mağaza bölmələri yoxdur']]}
 ];
 const tabs=document.getElementById('tabs'),rail=document.getElementById('rail'),fdesc=document.getElementById('fdesc');
-const bL=document.getElementById('m-light'),bD=document.getElementById('m-dark');
-let cur=flows[0],dark=false;
+let cur=flows[0];
 function render(){
   tabs.innerHTML=flows.map(f=>`<button class="tab" role="tab" id="t-${f.id}" aria-selected="${f===cur}">${f.name}</button>`).join('');
   fdesc.textContent=cur.desc;
-  rail.innerHTML=cur.s.map(([f,t,d])=>`<figure><img loading="lazy" src="assets/${f}${dark?'-dark':''}.webp" alt="${t} ekranı"><figcaption><b>${t}</b><span>${d}</span></figcaption></figure>`).join('');
+  rail.innerHTML=cur.s.map(([f,t,d])=>`<figure><img loading="lazy" src="assets/${f}.webp" alt="${t} ekranı"><figcaption><b>${t}</b><span>${d}</span></figcaption></figure>`).join('');
   rail.scrollLeft=0;
 }
 tabs.addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;cur=flows.find(f=>'t-'+f.id===b.id);render();});
-function setMode(d){dark=d;bL.setAttribute('aria-pressed',!d);bD.setAttribute('aria-pressed',d);render();}
-bL.addEventListener('click',()=>setMode(false));bD.addEventListener('click',()=>setMode(true));
 const step=()=>{const f=rail.querySelector('figure');return f?f.getBoundingClientRect().width+22:260};
 document.getElementById('prev').addEventListener('click',()=>rail.scrollBy({left:-step(),behavior:'smooth'}));
 document.getElementById('next').addEventListener('click',()=>rail.scrollBy({left:step(),behavior:'smooth'}));
